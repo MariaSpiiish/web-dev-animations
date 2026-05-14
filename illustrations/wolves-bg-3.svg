@@ -1,0 +1,40 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 1600 700"
+  preserveAspectRatio="xMidYMid slice"
+>
+  <defs>
+    <linearGradient id="hillGradient" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2f9ddd" />
+      <stop offset="100%" stop-color="#146fa8" />
+    </linearGradient>
+  </defs>
+
+  <path
+    d="M0 500
+           C90 455 185 470 300 420
+           C410 370 460 440 560 470
+           C670 505 715 460 770 472
+           C850 490 880 450 970 430
+           C1080 405 1130 335 1240 355
+           C1345 375 1390 455 1510 460
+           C1560 462 1585 475 1600 490
+           L1600 700
+           L0 700 Z"
+    fill="url(#hillGradient)"
+  />
+
+  <path
+    d="M0 545
+           C120 500 220 525 340 480
+           C445 440 520 515 650 510
+           C760 505 800 465 900 490
+           C1000 515 1075 445 1195 455
+           C1320 465 1370 525 1500 520
+           C1550 518 1580 530 1600 545
+           L1600 700
+           L0 700 Z"
+    fill="#1b82bd"
+    opacity="0.45"
+  />
+</svg>

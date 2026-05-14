@@ -1,0 +1,76 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 1600 700"
+  preserveAspectRatio="xMidYMid slice"
+>
+  <g opacity="0.75">
+    <path
+      d="M0 440
+             L120 365
+             L170 390
+             L270 285
+             L365 360
+             L450 295
+             L540 360
+             L620 305
+             L700 230
+             L850 360
+             L930 315
+             L1020 385
+             L1130 285
+             L1280 395
+             L1430 315
+             L1600 420
+             L1600 700
+             L0 700 Z"
+      fill="#7fc8f8"
+    />
+
+    <path
+      d="M270 285 L365 360 L305 335 L322 325 L290 300 Z"
+      fill="#a7ddff"
+      opacity="0.7"
+    />
+    <path
+      d="M450 295 L540 360 L485 340 L500 325 L470 310 Z"
+      fill="#a7ddff"
+      opacity="0.7"
+    />
+    <path
+      d="M700 230 L850 360 L735 330 L755 315 L715 280 Z"
+      fill="#a7ddff"
+      opacity="0.75"
+    />
+    <path
+      d="M1130 285 L1280 395 L1170 350 L1190 335 L1145 310 Z"
+      fill="#a7ddff"
+      opacity="0.7"
+    />
+    <path
+      d="M1430 315 L1600 420 L1485 375 L1500 360 L1448 338 Z"
+      fill="#a7ddff"
+      opacity="0.65"
+    />
+
+    <path
+      d="M0 460
+             L160 380
+             L270 470
+             L420 365
+             L520 445
+             L640 345
+             L760 430
+             L850 370
+             L940 445
+             L1080 350
+             L1210 440
+             L1330 380
+             L1500 455
+             L1600 410
+             L1600 700
+             L0 700 Z"
+      fill="#67baf1"
+      opacity="0.5"
+    />
+  </g>
+</svg>

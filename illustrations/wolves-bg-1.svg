@@ -1,0 +1,53 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 1600 700"
+  preserveAspectRatio="xMidYMid slice"
+>
+  <defs>
+    <linearGradient id="skyGradient" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3db5f5" />
+      <stop offset="60%" stop-color="#9ee3ff" />
+      <stop offset="100%" stop-color="#d9f6ff" />
+    </linearGradient>
+  </defs>
+
+  <rect width="1600" height="700" fill="url(#skyGradient)" />
+
+  <g fill="#ffffff" opacity="0.85">
+    <path
+      d="M95 145
+             C95 125 115 115 135 123
+             C140 95 165 78 195 82
+             C225 86 245 105 250 132
+             C270 122 292 132 300 152
+             L95 152 Z"
+    />
+
+    <path
+      d="M410 205
+             C415 190 430 185 445 192
+             C450 175 470 165 488 173
+             C505 180 512 194 514 207
+             C528 203 540 210 545 222
+             L410 222 Z"
+    />
+
+    <path
+      d="M1195 170
+             C1200 150 1220 142 1238 150
+             C1245 120 1275 100 1305 108
+             C1335 116 1350 140 1353 166
+             C1375 156 1398 168 1405 190
+             L1195 190 Z"
+    />
+
+    <path
+      d="M1435 235
+             C1440 220 1455 215 1468 222
+             C1475 202 1495 195 1510 205
+             C1525 215 1528 230 1528 238
+             C1545 235 1555 242 1560 252
+             L1435 252 Z"
+    />
+  </g>
+</svg>

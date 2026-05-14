@@ -1,0 +1,429 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Exercise #13 || Animated illustration</title>
+
+    <!-- Reset -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/modern-normalize@2.0.0/modern-normalize.min.css"
+    />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lato&family=Playfair+Display:wght@700&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      :root {
+        --color-text: #151618;
+        --color-accent: #e76a10;
+        --color-bg: white;
+      }
+
+      html {
+        font-size: 16px;
+        font-family: "Lato", sans-serif;
+        line-height: 1.5;
+      }
+
+      body {
+        color: var(--color-text);
+        background-color: var(--color-bg);
+      }
+
+      h1 {
+        font-family: "Playfair Display", serif;
+        font-size: 4rem;
+        line-height: 1.2;
+      }
+
+      p {
+        font-size: 1.125rem;
+        line-height: 1.4;
+      }
+
+      a {
+        text-decoration: none;
+        color: var(--color-text);
+        font-size: 0.875rem;
+        transition: color 0.5s ease-in-out;
+      }
+
+      img {
+        display: block;
+      }
+
+      a:hover {
+        color: var(--color-accent);
+      }
+
+      header {
+        margin: 3rem 4rem 10rem;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        z-index: 100;
+        position: relative;
+      }
+
+      .header-side-content {
+        flex: 1;
+        display: flex;
+        justify-content: flex-start;
+      }
+
+      .header-side-content:last-child {
+        justify-content: flex-end;
+      }
+
+      .button {
+        appearance: none;
+        background-color: transparent;
+        border: none;
+        cursor: pointer;
+      }
+
+      .button.primary {
+        background-color: var(--color-accent);
+        color: white;
+        font-size: 1.125rem;
+        padding: 1rem 2rem;
+        border-radius: 0.25rem;
+        transition: background-color 0.2s ease-in-out;
+      }
+
+      .button.primary:hover {
+        background-color: var(--color-text);
+      }
+
+      #menu-button svg {
+        fill: var(--color-text);
+        transition: 0.5s ease-in-out;
+      }
+
+      ul.unstyled {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+      }
+
+      #nav-social ul {
+        display: flex;
+        gap: 1.5rem;
+        align-items: center;
+      }
+
+      #nav-social li {
+        position: relative;
+        display: flex;
+        align-items: center;
+      }
+
+      #nav-social li:not(:last-child)::after {
+        content: "";
+        display: inline-block;
+        height: 1px;
+        width: 0.5rem;
+        background-color: var(--color-text);
+        margin-left: 1.5rem;
+        transition: background-color 0.5s ease-in-out;
+      }
+
+      .container {
+        margin: 0 4rem;
+      }
+
+      #hero {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 10rem;
+      }
+
+      #hero-content {
+        margin-left: 4rem;
+      }
+
+      #hero h1,
+      #hero p {
+        max-width: 32vw;
+        margin: 0 0 3rem;
+      }
+
+      #menu-container {
+        position: absolute;
+        inset: 0;
+        background-color: var(--color-text);
+        text-align: center;
+        display: grid;
+        place-content: center;
+        z-index: 99;
+        height: 0;
+        transition: height 0.5s cubic-bezier(0.14, 0.65, 0.15, 1);
+      }
+
+      #menu-container a {
+        display: inline-block;
+        font-size: 2.25rem;
+        line-height: 1.4;
+        margin-bottom: 2rem;
+        transition: color 0.5s ease-in-out;
+        color: var(--color-bg);
+      }
+
+      #menu-container a:hover {
+        color: var(--color-accent);
+      }
+
+      #menu-container li {
+        opacity: 0;
+        transition: opacity 0.2s ease-in-out;
+      }
+
+      :root[menu-open] #menu-container {
+        height: 100%;
+      }
+
+      :root[menu-open] #menu-container li {
+        opacity: 1;
+      }
+
+      :root[menu-open] #nav-social a {
+        color: var(--color-bg);
+      }
+
+      :root[menu-open] #nav-social li::after {
+        background-color: var(--color-bg);
+      }
+
+      #menu-button {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        gap: 3.5px;
+        width: 2.5rem;
+        height: 2.5rem;
+        align-items: center;
+        justify-content: center;
+      }
+
+      #menu-button span {
+        width: 25px;
+        height: 2.5px;
+        border-radius: 2px;
+        background-color: var(--color-text);
+        transition:
+          transform 0.3s ease-in-out,
+          opacity 0.3s ease-in-out,
+          background-color 0.5s ease-in-out;
+        transform-origin: center;
+      }
+
+      :root[menu-open] #menu-button span:nth-child(1) {
+        transform: translate3d(0, 6px, 0) rotate(45deg);
+      }
+
+      :root[menu-open] #menu-button span:nth-child(2) {
+        transform: scaleX(0);
+        opacity: 0;
+      }
+
+      :root[menu-open] #menu-button span:nth-child(3) {
+        transform: translate3d(0, -6px, 0) rotate(-45deg);
+      }
+
+      :root[menu-open] #menu-button span {
+        background-color: var(--color-bg);
+      }
+
+      /* Air */
+      #location-pin {
+        animation: 4s infinite bounce;
+        transform-box: fill-box;
+        transform-origin: center bottom;
+      }
+
+      @keyframes bounce {
+        from,
+        20%,
+        53%,
+        to {
+          animation-timing-function: cubic-bezier(0.215, 0.61, 0.355, 1);
+          transform: translate3d(0, 0, 0);
+        }
+
+        40%,
+        43% {
+          animation-timing-function: cubic-bezier(0.755, 0.05, 0.855, 0.06);
+          transform: translate3d(0, -30px, 0) scaleY(1.1);
+        }
+
+        70% {
+          animation-timing-function: cubic-bezier(0.755, 0.05, 0.855, 0.06);
+          transform: translate3d(0, -15px, 0) scaleY(1.05);
+        }
+
+        80% {
+          transition-timing-function: cubic-bezier(0.215, 0.61, 0.355, 1);
+          transform: translate3d(0, 0, 0) scaleY(0.95);
+        }
+
+        90% {
+          transform: translate3d(0, -4px, 0) scaleY(1.02);
+        }
+      }
+      #globe {
+        animation: 20s infinite linear globe-spin;
+        transform-box: fill-box;
+        transform-origin: center center;
+      }
+      @keyframes globe-spin {
+        from {
+          transform: rotate(0deg);
+        }
+        to {
+          transform: rotate(360deg);
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="header-side-content">
+        <button class="button" id="menu-button">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+
+      <a href="/"><img src="images/logo-nn-color.svg" alt="Logo" /></a>
+
+      <div class="header-side-content">
+        <nav id="nav-social">
+          <ul class="unstyled">
+            <li><a href="">YouTube</a></li>
+            <li><a href="">Facebook</a></li>
+            <li><a href="">Instagram</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <div id="menu-container">
+      <ul class="unstyled">
+        <li><a href="">Home</a></li>
+        <li><a href="">Destinations</a></li>
+        <li><a href="">Tour Packages</a></li>
+        <li><a href="">Travel Tips</a></li>
+        <li><a href="">Contact Us</a></li>
+      </ul>
+    </div>
+
+    <div class="container">
+      <section id="hero">
+        <div id="hero-content">
+          <h1>Navigate Your Dreams</h1>
+          <p>
+            Unlock the adventure of a lifetime with personalized travel guides,
+            tailored experiences, and unparalleled local insights.
+          </p>
+          <button class="button primary">Start Your Journey</button>
+        </div>
+
+        <!-- Air -->
+        <svg
+          width="220"
+          height="260"
+          viewBox="0 0 220 260"
+          xmlns="http://www.w3.org/2000/svg"
+          fill="none"
+        >
+          <!-- Globe -->
+          <g transform="translate(110 185)">
+            <g id="globe">
+              <circle
+                cx="0"
+                cy="0"
+                r="58"
+                stroke="#2563EB"
+                stroke-width="4"
+                fill="#DBEAFE"
+              />
+              <ellipse
+                cx="0"
+                cy="0"
+                rx="58"
+                ry="22"
+                stroke="#2563EB"
+                stroke-width="2"
+              />
+              <ellipse
+                cx="0"
+                cy="0"
+                rx="58"
+                ry="40"
+                stroke="#2563EB"
+                stroke-width="2"
+              />
+              <ellipse
+                cx="0"
+                cy="0"
+                rx="22"
+                ry="58"
+                stroke="#2563EB"
+                stroke-width="2"
+              />
+              <ellipse
+                cx="0"
+                cy="0"
+                rx="40"
+                ry="58"
+                stroke="#2563EB"
+                stroke-width="2"
+              />
+              <line
+                x1="-58"
+                y1="0"
+                x2="58"
+                y2="0"
+                stroke="#2563EB"
+                stroke-width="2"
+              />
+            </g>
+          </g>
+
+          <!-- Pin -->
+          <g transform="translate(110 45)">
+            <g id="location-pin">
+              <path
+                d="M0 0C-18 0 -32 14 -32 32C-32 55 -6 79 0 88C6 79 32 55 32 32C32 14 18 0 0 0Z"
+                fill="#EF4444"
+              />
+              <circle cx="0" cy="32" r="11" fill="white" />
+            </g>
+          </g>
+        </svg>
+        <!-- End Air -->
+      </section>
+    </div>
+
+    <script>
+      const menuButton = document.querySelector("#menu-button");
+      const rootElement = document.documentElement;
+
+      menuButton.addEventListener("click", () => {
+        rootElement.toggleAttribute("menu-open");
+      });
+
+      // Air
+    </script>
+  </body>
+</html>

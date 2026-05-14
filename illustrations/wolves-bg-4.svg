@@ -1,0 +1,104 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 1600 700"
+  preserveAspectRatio="xMidYMid slice"
+>
+  <defs>
+    <linearGradient id="groundGradient" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2d7f4f" />
+      <stop offset="100%" stop-color="#0f4d35" />
+    </linearGradient>
+    
+    <g id="pine">
+      <path
+        d="M40 0 L65 55 L52 52 L78 105 L60 100 L88 160 L0 160 L28 100 L10 105 L36 52 L23 55 Z"
+      />
+      <rect x="35" y="130" width="10" height="35" />
+    </g>
+
+    <g id="smallPine">
+      <path
+        d="M28 0 L48 45 L38 42 L58 85 L45 82 L65 130 L0 130 L20 82 L7 85 L27 42 L17 45 Z"
+      />
+      <rect x="25" y="105" width="8" height="28" />
+    </g>
+  </defs>
+
+  <path
+    d="M0 615
+           C150 575 310 560 470 575
+           C650 590 760 640 950 620
+           C1120 600 1280 575 1600 635
+           L1600 700
+           L0 700 Z"
+    fill="#2a7a4b"
+  />
+
+  <path
+    d="M0 665
+           C220 625 405 640 620 610
+           C850 575 1045 565 1270 590
+           C1420 607 1520 635 1600 655
+           L1600 700
+           L0 700 Z"
+    fill="url(#groundGradient)"
+  />
+
+  <g fill="#0d5a61" opacity="0.65">
+    <use href="#smallPine" x="5" y="505" />
+    <use href="#smallPine" x="80" y="520" />
+    <use href="#smallPine" x="155" y="505" />
+    <use href="#smallPine" x="240" y="515" />
+    <use href="#smallPine" x="315" y="500" />
+    <use href="#smallPine" x="390" y="520" />
+    <use href="#smallPine" x="465" y="510" />
+    <use href="#smallPine" x="540" y="530" />
+    <use href="#smallPine" x="615" y="515" />
+    <use href="#smallPine" x="700" y="525" />
+    <use href="#smallPine" x="780" y="510" />
+    <use href="#smallPine" x="860" y="530" />
+    <use href="#smallPine" x="940" y="505" />
+    <use href="#smallPine" x="1025" y="520" />
+    <use href="#smallPine" x="1110" y="510" />
+    <use href="#smallPine" x="1195" y="525" />
+    <use href="#smallPine" x="1280" y="505" />
+    <use href="#smallPine" x="1365" y="520" />
+    <use href="#smallPine" x="1450" y="510" />
+    <use href="#smallPine" x="1530" y="525" />
+  </g>
+
+  <g fill="#06464b">
+    <use href="#pine" x="20" y="490" />
+    <use href="#pine" x="95" y="455" />
+    <use href="#pine" x="180" y="475" />
+    <use href="#pine" x="275" y="455" />
+    <use href="#pine" x="380" y="485" />
+    <use href="#pine" x="520" y="500" />
+    <use href="#pine" x="640" y="510" />
+    <use href="#pine" x="760" y="490" />
+    <use href="#pine" x="900" y="465" />
+    <use href="#pine" x="1010" y="490" />
+    <use href="#pine" x="1170" y="485" />
+    <use href="#pine" x="1280" y="455" />
+    <use href="#pine" x="1350" y="430" />
+    <use href="#pine" x="1460" y="475" />
+    <use href="#pine" x="1540" y="480" />
+  </g>
+
+  <g fill="#083f3d" opacity="0.9">
+    <use href="#smallPine" x="-20" y="555" />
+    <use href="#smallPine" x="55" y="545" />
+    <use href="#smallPine" x="130" y="560" />
+    <use href="#smallPine" x="220" y="545" />
+    <use href="#smallPine" x="330" y="555" />
+    <use href="#smallPine" x="450" y="560" />
+    <use href="#smallPine" x="585" y="548" />
+    <use href="#smallPine" x="710" y="555" />
+    <use href="#smallPine" x="835" y="545" />
+    <use href="#smallPine" x="970" y="560" />
+    <use href="#smallPine" x="1090" y="550" />
+    <use href="#smallPine" x="1220" y="555" />
+    <use href="#smallPine" x="1390" y="548" />
+    <use href="#smallPine" x="1510" y="560" />
+  </g>
+</svg>
